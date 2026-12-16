@@ -22,14 +22,6 @@ Overview of SpaTemporal
 .. image:: SpaTemporal_overview.jpg
    :width: 600
 
-**(A)** Representative spatiotemporal transcriptomics datasets across developmental stages and conditions, including axolotl telencephalon, mouse embryo development, mouse brain development, and mouse Alzheimer’s disease.
-**(B)** Workflow of SpaTemporal.
-1. Input gene expression and spatial coordinates from multiple time points.
-2. Alignment of spatial coordinates into a shared reference to reduce morphological variation.
-3. Latent representation learning via a spatiotemporal graph neural network that integrates spatial and temporal dependencies.
-4. Cross-temporal triplet learning, where triplets are constructed in the latent space to enforce temporal consistency and improve representation discriminability.
-**(C)** Downstream analyses, including spatial domain dynamics, pseudo-spatiotemporal mapping, temporal evolution inference, and multi-time-point data integration.
-
 Installation
 ============
 First clone the repository.
