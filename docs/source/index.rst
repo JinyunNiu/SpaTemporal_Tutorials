@@ -3,7 +3,7 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-SpaTemporal: a deep temporal-aware framework for the integration of spatiotemporal transcriptomics
+SpaTemporal: a deep temporal-aware framework for developmental trajectory reconstruction from spatiotemporal transcriptomics
 =======================================
 
 .. toctree::
@@ -19,7 +19,7 @@ SpaTemporal: a deep temporal-aware framework for the integration of spatiotempor
 
 Overview of SpaTemporal
 ==================
-.. image:: Overview.SpaTemporal.jpg
+.. image:: SpaTemporal_overview.jpg
    :width: 600
 
 **(A)** Representative spatiotemporal transcriptomics datasets across developmental stages and conditions, including axolotl telencephalon, mouse embryo development, mouse brain development, and mouse Alzheimer’s disease.
