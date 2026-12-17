@@ -50,11 +50,13 @@ It's recommended to create a separate conda environment for running SpaTemporal:
    conda activate SpaTemporal
 
 CPU only
+
 conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 cpuonly -c pytorch
 pip install torch-geometric==2.6.1
 pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cpu.html
 
 GPU available
+
 conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 pytorch-cuda=12.1 -c pytorch -c nvidia
 pip install torch-geometric==2.6.1
 pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
