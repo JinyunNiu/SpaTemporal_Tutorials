@@ -49,27 +49,15 @@ It's recommended to create a separate conda environment for running SpaTemporal:
    #activate your environment
    conda activate SpaTemporal
 
-**CPU only**
+#### If CPU only ####
+conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 cpuonly -c pytorch
+pip install torch-geometric==2.6.1
+pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cpu.html
 
-.. code-block:: bash
-
-   python -m pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 \
-       --index-url https://download.pytorch.org/whl/cpu
-
-   sed 's/+pt22cu121/+pt22cpu/g' requirements.txt > requirements-cpu.txt
-
-   python -m pip install -r requirements-cpu.txt \
-       -f https://data.pyg.org/whl/torch-2.2.0+cpu.html
-
-**NVIDIA GPU (CUDA 12.1)**
-
-.. code-block:: bash
-
-   python -m pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 \
-       --index-url https://download.pytorch.org/whl/cu121
-
-   python -m pip install -r requirements.txt \
-       -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
+#### If GPU available ####
+conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 pytorch-cuda=12.1 -c pytorch -c nvidia
+pip install torch-geometric==2.6.1
+pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
 
 Install all the required packages.
 
