@@ -34,14 +34,14 @@ Installation
 ============
 First clone the repository.
 
-.. code-block:: python
+.. code-block:: bash
 
    https://github.com/JinyunNiu/SpaTemporal.git
    cd SpaTemporal-main/SpaTemporal-main
 
 It's recommended to create a separate conda environment for running SpaTemporal:
 
-.. code-block:: python
+.. code-block:: bash
 
    #create an environment called SpaTemporal
    conda create -n SpaTemporal python=3.9
