@@ -32,21 +32,22 @@ Overview of SpaTemporal
 
 Installation
 ============
-First clone the repository.
+
+First, clone the SpaTemporal repository.
 
 .. code-block:: bash
 
-   https://github.com/JinyunNiu/SpaTemporal.git
-   cd SpaTemporal-main/SpaTemporal-main
+   git clone https://github.com/JinyunNiu/SpaTemporal.git
+   cd SpaTemporal
 
-It's recommended to create a separate conda environment for running SpaTemporal:
+We recommend creating a separate conda environment for running SpaTemporal.
 
 .. code-block:: bash
 
-   #create an environment called SpaTemporal
-   conda create -n SpaTemporal python=3.9
+   # Create a conda environment
+   conda create -n SpaTemporal python=3.9 -y
 
-   #activate your environment
+   # Activate the environment
    conda activate SpaTemporal
 
 Install PyTorch and PyTorch Geometric (PyG) according to your
@@ -56,42 +57,58 @@ hardware configuration. Choose one of the following two options.
 
 .. code-block:: bash
 
-conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 cpuonly -c pytorch
+   conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 cpuonly -c pytorch
 
-pip install torch-geometric==2.6.1
+   pip install torch-geometric==2.6.1
 
-pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cpu.html
+   pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cpu.html
 
-**GPU available**
+**GPU available (CUDA 12.1)**
 
 .. code-block:: bash
 
-conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 pytorch-cuda=12.1 -c pytorch -c nvidia
+   conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 pytorch-cuda=12.1 -c pytorch -c nvidia
 
-pip install torch-geometric==2.6.1
+   pip install torch-geometric==2.6.1
 
-pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
+   pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
 
-Install all the required packages.
+For other PyTorch and CUDA versions, please refer to the
+`PyTorch installation guide <https://pytorch.org/get-started/previous-versions/>`_
+and the
+`PyTorch Geometric installation guide <https://pytorch-geometric.readthedocs.io/en/latest/install/installation.html>`_.
 
-.. code-block:: python
+Install R and mclust for model-based clustering.
+
+.. code-block:: bash
+
+   conda install -y -c conda-forge r-base=4.3 r-mclust
+
+SpaTemporal uses rpy2 to access the R package mclust for clustering.
+For more details, please refer to
+`rpy2 <https://pypi.org/project/rpy2/>`_ and
+`mclust <https://cran.r-project.org/web/packages/mclust/index.html>`_.
+
+Install scikit-misc for highly variable gene selection in Scanpy.
+We recommend using the following version to avoid potential
+compatibility issues.
+
+.. code-block:: bash
+
+   pip install numpy==1.26.0
+   pip install --no-deps -i https://test.pypi.org/simple/ "scikit-misc==0.2.0rc1"
+
+Install the remaining dependencies.
+
+.. code-block:: bash
 
    pip install -r requirements.txt
 
-The rpy2 and mclust are used for mclust clustering. For installation details, please refer to https://pypi.org/project/rpy2/ and https://cran.r-project.org/web/packages/mclust/index.html.
+Finally, install SpaTemporal.
 
-The scikit-misc is used to support the data preprocessing part of Scanpy. However, version mismatches may cause errors during actual use. Please use the following code to install it:
+.. code-block:: bash
 
-.. code-block:: python
-
-   pip install -i https://test.pypi.org/simple/ "scikit-misc==0.2.0rc1"
-
-Install SpaTemporal.
-	
-.. code-block:: python
-
-   python setup.py build
-   python setup.py install
+   pip install .
 
 Citation
 ========
