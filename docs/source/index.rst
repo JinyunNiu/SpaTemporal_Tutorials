@@ -7,6 +7,12 @@ SpaTemporal: a deep temporal-aware framework for developmental trajectory recons
 =======================================
 
 .. toctree::
+   :hidden:
+
+   Home <self>
+
+.. toctree::
+   :caption: Tutorials
    :maxdepth: 1
 
    Tutorial_Align_MOE
