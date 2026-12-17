@@ -39,7 +39,7 @@ First clone the repository.
    https://github.com/JinyunNiu/SpaTemporal.git
    cd SpaTemporal-main/SpaTemporal-main
 
-It's recommended to create a separate conda environment for running STAligner:
+It's recommended to create a separate conda environment for running SpaTemporal:
 
 .. code-block:: python
 
@@ -48,6 +48,28 @@ It's recommended to create a separate conda environment for running STAligner:
 
    #activate your environment
    conda activate SpaTemporal
+
+**CPU only**
+
+.. code-block:: bash
+
+   python -m pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 \
+       --index-url https://download.pytorch.org/whl/cpu
+
+   sed 's/+pt22cu121/+pt22cpu/g' requirements.txt > requirements-cpu.txt
+
+   python -m pip install -r requirements-cpu.txt \
+       -f https://data.pyg.org/whl/torch-2.2.0+cpu.html
+
+**NVIDIA GPU (CUDA 12.1)**
+
+.. code-block:: bash
+
+   python -m pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 \
+       --index-url https://download.pytorch.org/whl/cu121
+
+   python -m pip install -r requirements.txt \
+       -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
 
 Install all the required packages.
 
