@@ -12,10 +12,12 @@ SpaTemporal: a deep temporal-aware framework for developmental trajectory recons
    Tutorial_Align_MOE
    Tutorial_Align_Axolotl
    Tutorial_Align_Alzheimer
-   Tutorial_MOE
-   Tutorial_MOB
-   Tutorial_Axolotl
-   Tutorial_Alzheimer
+   Tutorial_Integrateion_MOE
+   Tutorial_Integrateion_MOB
+   Tutorial_Integrateion_Axolotl
+   Tutorial_Integrateion_Alzheimer
+   Tutorial_Trajectory_MOE
+	
 
 Overview of SpaTemporal
 ==================
