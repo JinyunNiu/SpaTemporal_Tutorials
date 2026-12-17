@@ -54,6 +54,8 @@ hardware configuration. Choose one of the following two options.
 
 **CPU only**
 
+.. code-block:: bash
+
 conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 cpuonly -c pytorch
 
 pip install torch-geometric==2.6.1
@@ -61,6 +63,8 @@ pip install torch-geometric==2.6.1
 pip install torch-scatter==2.1.2 torch-sparse==0.6.18 torch-cluster==1.6.3 torch-spline-conv==1.2.2 -f https://data.pyg.org/whl/torch-2.2.0+cpu.html
 
 **GPU available**
+
+.. code-block:: bash
 
 conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 pytorch-cuda=12.1 -c pytorch -c nvidia
 
