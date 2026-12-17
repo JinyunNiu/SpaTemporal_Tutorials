@@ -49,6 +49,9 @@ It's recommended to create a separate conda environment for running SpaTemporal:
    #activate your environment
    conda activate SpaTemporal
 
+Install PyTorch and PyTorch Geometric (PyG) according to your
+hardware configuration. Choose one of the following two options.
+
 CPU only
 
 conda install -y pytorch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 cpuonly -c pytorch
